@@ -4,4 +4,3 @@
 - Guerrout Rayan
 - Meliani Abdelhadi
 - Amaten Abderraouf
-- Chaoui Abderrahmane
